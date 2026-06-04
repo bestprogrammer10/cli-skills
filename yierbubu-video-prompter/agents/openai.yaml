@@ -1,0 +1,5 @@
+interface:
+  display_name: "一二布布视频提示词"
+  short_description: "生成一二布布AIGC视频提示词与音频层"
+  default_prompt: "Use $yierbubu-video-prompter to generate AIGC video prompts from this storyboard."
+

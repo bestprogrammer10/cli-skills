@@ -1,0 +1,5 @@
+interface:
+  display_name: "一二布布编剧"
+  short_description: "把灵感打磨成一二布布治愈短剧剧本"
+  default_prompt: "Use $yierbubu-story-teller to turn this 一二布布 idea into a polished healing script."
+

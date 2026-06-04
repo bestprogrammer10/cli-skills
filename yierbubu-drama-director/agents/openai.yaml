@@ -1,0 +1,5 @@
+interface:
+  display_name: "一二布布分镜导演"
+  short_description: "把确认剧本拆成可制作的一二布布分镜表"
+  default_prompt: "Use $yierbubu-drama-director to convert this approved 一二布布 script into a storyboard."
+
